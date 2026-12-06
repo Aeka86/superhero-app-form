@@ -1,6 +1,15 @@
 import { useState } from 'react'
+import './style.css';
 
 function App() {
+  const powerSourceOptions = [
+    'Bitten by a strange creature',
+    'Radioactive exposure',
+    'Science experiment',
+    'Alien heritage',
+    'Ancient artifact discovery',
+    'Other'
+  ];
  
   const [heroName, setHeroName] = useState('');
   const [realName, setRealName] = useState('');
@@ -28,33 +37,20 @@ function App() {
               onChange={e => setRealName(e.target.value)}
             />
           </label>
+          </div>
           <label className='section column'> 
             How did you get your powers?
             <select>
               <option value="">
                 Select one
               </option>
-              <option>
-                Bitten by a strange creature
-              </option>
-              <option>
-                Radioactive exposure
-              </option>
-              <option>
-Science experiment
-              </option>
-              <option>
-Alien heritage 
-              </option>
-              <option>
-Ancient artifact discovery
-              </option>
-              <option>
-Other
-              </option>
+              {powerSourceOptions.map((source) => (
+        <option key={source} value={source}>{source}</option>
+      ))}  
               </select>
           </label>
-        </div>
+        
+        
       </form>
     </div>
   )
