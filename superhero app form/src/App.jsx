@@ -28,6 +28,32 @@ function App() {
               onChange={e => setRealName(e.target.value)}
             />
           </label>
+          <label className='section column'> 
+            How did you get your powers?
+            <select>
+              <option value="">
+                Select one
+              </option>
+              <option>
+                Bitten by a strange creature
+              </option>
+              <option>
+                Radioactive exposure
+              </option>
+              <option>
+Science experiment
+              </option>
+              <option>
+Alien heritage 
+              </option>
+              <option>
+Ancient artifact discovery
+              </option>
+              <option>
+Other
+              </option>
+              </select>
+          </label>
         </div>
       </form>
     </div>
